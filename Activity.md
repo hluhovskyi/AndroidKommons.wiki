@@ -11,7 +11,7 @@ override fun onCreate(savedInstanceState: Bundle?) {
 }
 ```
 ### fun <V : View> Activity.getViewById(@IdRes id: Int): V
-
+Finds and casts a view that was identified by the _id_ attribute
 ```kotlin
 val refreshLayout: SwipeRefreshLayout
 val recyclerView: RecyclerView
