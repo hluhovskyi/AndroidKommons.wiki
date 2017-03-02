@@ -22,6 +22,4 @@
 
 ### fun cPreferencesDelegates.alendar(defaultValue: Long = 0, key: String? = null): CalendarPreferencesProperty
 
-### fun <T> PreferencesDelegates.custom(defaultValue: T, key: String? = null, mapperFrom: (String) -> T): CustomPreferencesProperty<T>
-
-### fun <T> PreferencesDelegates.custom(defaultValue: T, key: String? = null, mapperFrom: (String) -> T, mapperTo: (T) -> String): CustomPreferencesProperty<T>
+### fun <T> PreferencesDelegates.custom( ... ): CustomPreferencesProperty<T>
